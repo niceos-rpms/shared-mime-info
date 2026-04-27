@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:shared-mime-info:shared-mime-info:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gcc-c++",
+      "gettext",
+      "git",
+      "glib2-devel",
+      "itstool",
+      "libxml2-devel",
+      "make",
+      "meson",
+      "xmlto"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/shared-mime-info@2.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f7b6da9410c91bfaaca5142f0330fdca83c9594efe6160f53d41707310748d90",
+  "metadata_format": 2,
+  "package_dir": "shared-mime-info",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/shared-mime-info.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "shared-mime-info-2.4.tar.gz",
+        "gost12": "889fe8d23a176a20f4415e163c6bc574a4324fee66263dacfb5ed26c40ba4a48",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "shared-mime-info-2.4.tar.gz",
+        "remote_url": "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.4/shared-mime-info-2.4.tar.gz",
+        "sha256": "531291d0387eb94e16e775d7e73788d06d2b2fdd8cd2ac6b6b15287593b6a2de",
+        "size": 7852841,
+        "token": "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.4/shared-mime-info-2.4.tar.gz",
+        "wanted": "shared-mime-info-2.4.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.4-1",
+    "gost12": "5d2b848fb17288e5c5ded1d981efa6c9d7b2a24272425b20ef3f2216bedab556",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "shared-mime-info",
+    "preprocessed_sha256": "8b18235fea1305bcbb46a41319fb1b935cb0f60758a36a79bfcff486ba0e3ad9",
+    "release": "1",
+    "sha256": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac",
+    "summary": "Provides a database of MIME types for file type recognition",
+    "url": "http://freedesktop.org",
+    "version": "2.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "freedesktop.org",
+      "gitlab.freedesktop.org"
+    ]
+  }
+}

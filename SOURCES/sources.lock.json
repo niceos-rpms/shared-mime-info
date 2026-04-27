@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "shared-mime-info-2.4.tar.gz",
+      "gost12": "889fe8d23a176a20f4415e163c6bc574a4324fee66263dacfb5ed26c40ba4a48",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "shared-mime-info-2.4.tar.gz",
+      "remote_url": "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.4/shared-mime-info-2.4.tar.gz",
+      "sha256": "531291d0387eb94e16e775d7e73788d06d2b2fdd8cd2ac6b6b15287593b6a2de",
+      "size": 7852841,
+      "token": "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.4/shared-mime-info-2.4.tar.gz",
+      "wanted": "shared-mime-info-2.4.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "shared-mime-info",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.4-1",
+    "name": "shared-mime-info",
+    "release": "1",
+    "version": "2.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "shared-mime-info.spec",
+    "gost12": "5d2b848fb17288e5c5ded1d981efa6c9d7b2a24272425b20ef3f2216bedab556",
+    "preprocessed_sha256": "8b18235fea1305bcbb46a41319fb1b935cb0f60758a36a79bfcff486ba0e3ad9",
+    "sha256": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac"
+  }
+}

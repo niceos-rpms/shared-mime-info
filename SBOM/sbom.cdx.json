@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://freedesktop.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "shared-mime-info",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "shared-mime-info"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f7b6da9410c91bfaaca5142f0330fdca83c9594efe6160f53d41707310748d90"
+        }
+      ],
+      "purl": "pkg:rpm/shared-mime-info@2.4-1",
+      "type": "library",
+      "version": "2.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "531291d0387eb94e16e775d7e73788d06d2b2fdd8cd2ac6b6b15287593b6a2de"
+        }
+      ],
+      "name": "shared-mime-info-2.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.4/shared-mime-info-2.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "shared-mime-info-2.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://freedesktop.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "shared-mime-info",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "shared-mime-info"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f7b6da9410c91bfaaca5142f0330fdca83c9594efe6160f53d41707310748d90"
+        }
+      ],
+      "purl": "pkg:rpm/shared-mime-info@2.4-1",
+      "type": "library",
+      "version": "2.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

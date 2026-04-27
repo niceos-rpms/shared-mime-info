@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "shared-mime-info",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.4-1",
+        "old": "2.4-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "shared-mime-info",
+        "old": "shared-mime-info"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.4",
+        "old": "2.4"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "shared-mime-info-2.4.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac",
+      "exists_in_core": true,
+      "new_sha256": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac",
+      "old_lock_sha256": "3a1853dafdef92226e45b053622be5bf0cd2af68ce0e63cb7812fa1c668d71ac"
+    },
+    "spec_file": "shared-mime-info.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "shared-mime-info",
+  "run_id": "20260427T175349Z"
+}
